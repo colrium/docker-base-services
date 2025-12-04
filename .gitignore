@@ -1,6 +1,5 @@
-
-!proxy-manager/docker-compose.yml
-!portainer/docker-compose.yml
-!postgres/docker-compose.yml
+*/letsencrypt/
 */secrets/
+secrets/
+*/data/
 *.env

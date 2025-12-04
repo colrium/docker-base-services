@@ -1,0 +1,25 @@
+version: '3.7'
+
+secrets:
+  redis_password:
+    file: ./secrets/redis_password.txt
+
+services:
+  redis:
+    image: redis:latest    
+    container_name: redis
+    restart: unless-stopped
+    command: redis-server --requirepass $REDIS_PWD
+    environment:
+      REDIS_PWD: '${REDIS_PWD}'
+    # secrets:
+    #   - redis_password
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./data:/data
+
+networks:
+  default:
+    external:
+      name: gateway

@@ -100,6 +100,30 @@ python -c "import secrets; print(secrets.token_urlsafe(32))"
   postgres
   ```
 
+- **redis_password.txt**
+
+  ```
+  your_redis_password
+  ```
+
+- **mongo_user.txt**
+
+  ```
+  root
+  ```
+
+- **mongo_password.txt**
+
+  ```
+  your_mongo_password
+  ```
+
+- **mongo_db.txt**
+
+  ```
+  admin
+  ```
+
 Make sure to replace the placeholders with your actual sensitive information.
 
 
